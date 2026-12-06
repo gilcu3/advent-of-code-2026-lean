@@ -6,6 +6,17 @@ Solutions for [Advent of Code](https://adventofcode.com/) in [Lean 4](https://le
 
 <!--- benchmarking table --->
 
+| Day | Parsing | Part 1 | Part 2 | Total |
+| :-- | ------: | -----: | -----: | ----: |
+| [Day 1](./Days/Day01.lean) | 112.500 us | 36.645 us | 39.739 us | 188.884 us |
+| [Day 2](./Days/Day02.lean) | 2.598 us | 101.083 us | 11.107 us | 114.788 us |
+| [Day 3](./Days/Day03.lean) | 155.659 us | 6.587 ms | 1.028 s | 1.035 s |
+| [Day 4](./Days/Day04.lean) | 320.007 us | 993.118 us | 202.537 ms | 203.850 ms |
+| [Day 5](./Days/Day05.lean) | 2.808 us | 95.716 us | 180.544 ms | 180.643 ms |
+| [Day 6](./Days/Day06.lean) | 510.395 us | 4.814 ms | 6.110 ms | 11.435 ms |
+
+**Total:** 1.431 s
+
 <!--- benchmarking table --->
 
 ## Usage
