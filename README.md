@@ -8,14 +8,15 @@ Solutions for [Advent of Code](https://adventofcode.com/) in [Lean 4](https://le
 
 | Day | Parsing | Part 1 | Part 2 | Total |
 | :-- | ------: | -----: | -----: | ----: |
-| [Day 1](./Days/Day01.lean) | 112.500 us | 36.645 us | 39.739 us | 188.884 us |
-| [Day 2](./Days/Day02.lean) | 2.598 us | 101.083 us | 11.107 us | 114.788 us |
-| [Day 3](./Days/Day03.lean) | 155.659 us | 6.587 ms | 1.028 s | 1.035 s |
-| [Day 4](./Days/Day04.lean) | 320.007 us | 993.118 us | 202.537 ms | 203.850 ms |
-| [Day 5](./Days/Day05.lean) | 2.808 us | 95.716 us | 180.544 ms | 180.643 ms |
-| [Day 6](./Days/Day06.lean) | 510.395 us | 4.814 ms | 6.110 ms | 11.435 ms |
+| [Day 1](./Days/Day01.lean) | 112.435 us | 36.082 us | 39.926 us | 188.443 us |
+| [Day 2](./Days/Day02.lean) | 2.590 us | 99.146 us | 10.925 us | 112.661 us |
+| [Day 3](./Days/Day03.lean) | 144.878 us | 6.382 ms | 1.019 s | 1.025 s |
+| [Day 4](./Days/Day04.lean) | 317.583 us | 1.007 ms | 201.074 ms | 202.399 ms |
+| [Day 5](./Days/Day05.lean) | 3.398 us | 102.054 us | 177.889 ms | 177.994 ms |
+| [Day 6](./Days/Day06.lean) | 512.885 us | 4.782 ms | 6.031 ms | 11.326 ms |
+| [Day 7](./Days/Day07.lean) | 325.716 us | 123.056 us | 291.614 ms | 292.063 ms |
 
-**Total:** 1.431 s
+**Total:** 1.709 s
 
 <!--- benchmarking table --->
 

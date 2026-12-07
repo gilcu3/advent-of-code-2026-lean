@@ -6,6 +6,7 @@ import Days.Day03
 import Days.Day04
 import Days.Day05
 import Days.Day06
+import Days.Day07
 
 open Aoc
 
@@ -17,6 +18,7 @@ def days : List (Nat × Solution) := [
   (4, Day04.solution),
   (5, Day05.solution),
   (6, Day06.solution),
+  (7, Day07.solution),
 ]
 
 def main (args : List String) : IO UInt32 :=
