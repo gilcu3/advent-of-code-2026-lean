@@ -1,6 +1,7 @@
 name = "aoc2026"
 version = "0.1.0"
 defaultTargets = ["solve"]
+weakLeanArgs = ["--tstack=16777216"]
 
 # Rebuild the days when an example file changes, so their #examples checks run again.
 [[input_dir]]
